@@ -1,0 +1,313 @@
+{
+  "dragoneer": {
+    "displayName": "Dragoneer",
+    "industry": "Investment Fund",
+    "riskLevel": "🔴 HIGH SENSITIVITY",
+    "requirements": [
+      "All Call and Canopy experts must answer compliance questions",
+      "All unfavourable answers must be approved by client compliance",
+      "Verify they're compliant: Public companies and government officials",
+      "Expert profile must be posted to #funds-compliance-check for a ✅ green tick before any scheduling. If 🟡, confirm with compliance team",
+      "Company Ticker in expert's tagline if public (e.g. NASDAQ: AAPL)",
+      "Pre-approval required for: 2nd interaction in 1 month, 4th in 3 months, or 6th in 12 months",
+      "One or more investment target companies must be declared before work starts"
+    ],
+    "notes": null,
+    "complianceContact": "Gabi (gabriela@dragoneer.com) and Erin (erin@dragoneer.com)"
+  },
+  "diameter": {
+    "displayName": "Diameter",
+    "industry": "Investment Fund",
+    "riskLevel": "🔴 HIGH SENSITIVITY",
+    "requirements": [
+      "All Call experts must answer compliance questions",
+      "Canopy: TBC",
+      "Unfavourable answers flagged via gatekeeping for compliance review before scheduling",
+      "Verify they're compliant: Public companies and government officials",
+      "Expert profile must be posted to #funds-compliance-check for a ✅ green tick before any scheduling. If 🟡, confirm with compliance team",
+      "Company Ticker in expert's tagline if public (e.g. NASDAQ: AAPL)"
+    ],
+    "notes": null,
+    "complianceContact": "Colin Gaul (cgaul@diametercap.com) and Annabelle Corcoran (acorcoran@diametercap.com)"
+  },
+  "tcv": {
+    "displayName": "TCV",
+    "industry": "Investment Fund",
+    "riskLevel": "🔴 HIGH SENSITIVITY",
+    "requirements": [
+      "All Call and Canopy experts must answer compliance questions",
+      "All unfavourable answers must be approved for client compliance",
+      "Verify they're compliant: Public companies and government officials",
+      "Expert profile must be posted to #funds-compliance-check for a ✅ green tick before any scheduling. If 🟡, confirm with compliance team",
+      "Company Ticker in expert's tagline if public (e.g. NASDAQ: AAPL)",
+      "Any call requiring compliance approval must be sent to TCV at least 24 hours in advance",
+      "CO pre-approves all Canopy questions: TCV's Compliance Officer determines on individual Canopy basis whether CO review of answers is required before publication",
+      "Calls are usually chaperoned"
+    ],
+    "notes": null,
+    "complianceContact": "Brett (bbyrd.cw@tcv.com), Sarah (sball@tcv.com), and Amanda (aeisenberg@tcv.com)"
+  },
+  "summit": {
+    "displayName": "Summit Partners US",
+    "industry": "Investment Fund",
+    "riskLevel": "🔴 HIGH SENSITIVITY",
+    "requirements": [
+      "All Call and Canopy experts must answer compliance questions",
+      "All unfavourable answers must be approved for client compliance",
+      "Verify they're compliant: Public companies and government officials",
+      "Expert profile must be posted to #funds-compliance-check for a ✅ green tick before any scheduling. If 🟡, confirm with compliance team",
+      "Company Ticker in expert's tagline if public (e.g. NASDAQ: AAPL)",
+      "Projects with dual work streams (calls and Canopies) must be separated into different projects on the platform",
+      "No Canopies allowed from public company experts. All other experts proceed with standard Canopy compliance settings"
+    ],
+    "notes": null,
+    "complianceContact": "Carli (choulihan@summitpartners.com) and Haley (htackett@summitpartners.com)"
+  },
+  "ftv": {
+    "displayName": "FTV Capital",
+    "industry": "Investment Fund",
+    "riskLevel": "🟠 MID SENSITIVITY",
+    "requirements": [
+      "All Call and Canopy experts must answer compliance questions",
+      "Verify they're compliant: Public companies and government officials",
+      "LexisNexis screening ON"
+    ],
+    "notes": null,
+    "complianceContact": null
+  },
+  "radian": {
+    "displayName": "Radian Capital",
+    "industry": "Investment Fund",
+    "riskLevel": "🟠 MID SENSITIVITY",
+    "requirements": [
+      "All Call and Canopy experts must answer compliance questions",
+      "Verify they're compliant: Public companies and government officials",
+      "Call Chaperoning ON"
+    ],
+    "notes": null,
+    "complianceContact": null
+  },
+  "longridge": {
+    "displayName": "Long Ridge",
+    "industry": "Investment Fund",
+    "riskLevel": "🟠 MID SENSITIVITY",
+    "requirements": [
+      "All Call and Canopy experts must answer compliance questions",
+      "Verify they're compliant: Public companies and government officials",
+      "Client's compliance team must be added to every call",
+      "LexisNexis Screening ON"
+    ],
+    "notes": null,
+    "complianceContact": null
+  },
+  "gic": {
+    "displayName": "GIC US",
+    "industry": "Investment Fund",
+    "riskLevel": "🟠 MID SENSITIVITY",
+    "requirements": [
+      "All Call and Canopy experts must answer compliance questions",
+      "Verify they're compliant: Public companies and government officials",
+      "Only flag experts who answer unfavourably to Q1–Q2",
+      "If unfavourable answers are given to Q3–Q4, experts are automatically disqualified"
+    ],
+    "notes": null,
+    "complianceContact": null
+  },
+  "greathill": {
+    "displayName": "Great Hill",
+    "industry": "Investment Fund",
+    "riskLevel": "🟠 MID SENSITIVITY",
+    "requirements": [
+      "All Call and Canopy experts must answer compliance questions",
+      "Verify they're compliant: Public companies and government officials",
+      "If an expert answers unfavourably, simply reject them — no escalation needed",
+      "LexisNexis Screening ON",
+      "Call Chaperoning ON"
+    ],
+    "notes": null,
+    "complianceContact": null
+  },
+  "hig": {
+    "displayName": "H.I.G",
+    "industry": "Investment Fund",
+    "riskLevel": "🟠 MID SENSITIVITY",
+    "requirements": [
+      "All Call and Canopy experts must answer compliance questions",
+      "Verify they're compliant: Public companies and government officials",
+      "Client compliance email must be added to every call",
+      "Experts who reach 2 engagements within a 12-month period require notification/approval before proceeding",
+      "Reject experts who answer unfavourably"
+    ],
+    "notes": null,
+    "complianceContact": null
+  },
+  "otpp": {
+    "displayName": "OTPP",
+    "industry": "Investment Fund",
+    "riskLevel": "🟠 MID SENSITIVITY",
+    "requirements": [
+      "All Call and Canopy experts must answer compliance questions",
+      "Verify they're compliant: Public companies and government officials"
+    ],
+    "notes": null,
+    "complianceContact": null
+  },
+  "ta": {
+    "displayName": "TA Associates",
+    "industry": "Investment Fund",
+    "riskLevel": "🟠 MID SENSITIVITY",
+    "requirements": [
+      "All Call and Canopy experts must answer compliance questions",
+      "Verify they're compliant: Public companies and government officials",
+      "Client compliance email must be added to every call",
+      "Experts who reach 3 engagements within a 6-month period require notification/approval before proceeding",
+      "Call Chaperoning ON"
+    ],
+    "notes": null,
+    "complianceContact": null
+  },
+  "apax": {
+    "displayName": "Apax",
+    "industry": "Investment Fund",
+    "riskLevel": "🟢 LOW SENSITIVITY",
+    "requirements": [
+      "Platform handles compliance automatically",
+      "Ensure all public company flags are 100% accurate on the platform",
+      "Directly reject any expert with unfavorable answers — no escalation required"
+    ],
+    "notes": null,
+    "complianceContact": null
+  },
+  "westview": {
+    "displayName": "Westview",
+    "industry": "Investment Fund",
+    "riskLevel": "🟢 LOW SENSITIVITY",
+    "requirements": [
+      "Platform handles compliance automatically",
+      "Ensure all public company flags are 100% accurate on the platform",
+      "Directly reject any expert with unfavorable answers — no escalation required"
+    ],
+    "notes": null,
+    "complianceContact": null
+  },
+  "composition": {
+    "displayName": "Composition",
+    "industry": "Investment Fund",
+    "riskLevel": "🟢 LOW SENSITIVITY",
+    "requirements": [
+      "Platform handles compliance automatically",
+      "Ensure all public company flags are 100% accurate on the platform",
+      "Directly reject any expert with unfavorable answers — no escalation required"
+    ],
+    "notes": null,
+    "complianceContact": null
+  },
+  "eqt": {
+    "displayName": "EQT",
+    "industry": "Investment Fund",
+    "riskLevel": "🟢 LOW SENSITIVITY",
+    "requirements": [
+      "Platform handles compliance automatically",
+      "Ensure all public company flags are 100% accurate on the platform",
+      "Directly reject any expert with unfavorable answers — no escalation required"
+    ],
+    "notes": null,
+    "complianceContact": null
+  },
+  "warburg": {
+    "displayName": "Warburg",
+    "industry": "Investment Fund",
+    "riskLevel": "🟢 LOW SENSITIVITY",
+    "requirements": [
+      "Platform handles compliance automatically",
+      "Ensure all public company flags are 100% accurate on the platform",
+      "Directly reject any expert with unfavorable answers — no escalation required"
+    ],
+    "notes": null,
+    "complianceContact": null
+  },
+  "bain": {
+    "displayName": "Bain Cap",
+    "industry": "Investment Fund",
+    "riskLevel": "🟢 LOW SENSITIVITY",
+    "requirements": [
+      "Platform handles compliance automatically",
+      "Ensure all public company flags are 100% accurate on the platform",
+      "Directly reject any expert with unfavorable answers — no escalation required"
+    ],
+    "notes": null,
+    "complianceContact": null
+  },
+  "linden": {
+    "displayName": "Linden",
+    "industry": "Investment Fund",
+    "riskLevel": "🟢 LOW SENSITIVITY",
+    "requirements": [
+      "Platform handles compliance automatically",
+      "Ensure all public company flags are 100% accurate on the platform",
+      "Directly reject any expert with unfavorable answers — no escalation required"
+    ],
+    "notes": null,
+    "complianceContact": null
+  },
+  "falfurrias": {
+    "displayName": "Falfurrias",
+    "industry": "Investment Fund",
+    "riskLevel": "🟢 LOW SENSITIVITY",
+    "requirements": [
+      "Platform handles compliance automatically",
+      "Ensure all public company flags are 100% accurate on the platform",
+      "Directly reject any expert with unfavorable answers — no escalation required"
+    ],
+    "notes": null,
+    "complianceContact": null
+  },
+  "valor": {
+    "displayName": "Valor",
+    "industry": "Investment Fund",
+    "riskLevel": "🟢 LOW SENSITIVITY",
+    "requirements": [
+      "Platform handles compliance automatically",
+      "Ensure all public company flags are 100% accurate on the platform",
+      "Directly reject any expert with unfavorable answers — no escalation required"
+    ],
+    "notes": null,
+    "complianceContact": null
+  },
+  "springcoast": {
+    "displayName": "SpringCoast",
+    "industry": "Investment Fund",
+    "riskLevel": "🟢 LOW SENSITIVITY",
+    "requirements": [
+      "Platform handles compliance automatically",
+      "Ensure all public company flags are 100% accurate on the platform",
+      "Directly reject any expert with unfavorable answers — no escalation required"
+    ],
+    "notes": null,
+    "complianceContact": null
+  },
+  "trilantic": {
+    "displayName": "Trilantic",
+    "industry": "Investment Fund",
+    "riskLevel": "🟢 LOW SENSITIVITY",
+    "requirements": [
+      "Platform handles compliance automatically",
+      "Ensure all public company flags are 100% accurate on the platform",
+      "Directly reject any expert with unfavorable answers — no escalation required"
+    ],
+    "notes": null,
+    "complianceContact": null
+  },
+  "vitruvian": {
+    "displayName": "Vitruvian",
+    "industry": "Investment Fund",
+    "riskLevel": "🟢 LOW SENSITIVITY",
+    "requirements": [
+      "Platform handles compliance automatically",
+      "Ensure all public company flags are 100% accurate on the platform",
+      "Directly reject any expert with unfavorable answers — no escalation required"
+    ],
+    "notes": null,
+    "complianceContact": null
+  }
+}
